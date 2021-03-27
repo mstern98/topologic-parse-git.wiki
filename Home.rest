@@ -2,6 +2,10 @@ Welcome to the topologic-parse-git wiki!
 
 Creating Graphs has never been easier!!
 
+::
+    
+    struct graph *graph = parse_graph(filepath);
+
 Simply create a JSON file that looks like this!
 
 ::
